@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>user should be login</description>
+   <name>Login with valid email</name>
+   <tag>@sanity</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9bc1cfc7-7cd8-421c-8dc0-b95b565c100a</testCaseGuid>
+</TestCaseEntity>
