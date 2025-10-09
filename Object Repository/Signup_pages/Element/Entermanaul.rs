@@ -11,7 +11,7 @@
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//div[@id='root']/div/div/div/div/div/div[5]/div[3]/button</value>
+         <value>//*[@id=&quot;root&quot;]/div/div/div/div/div/div[5]/div[3]/button</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>a9d7c313-4b55-4ce0-941b-52dfc4be4105</webElementGuid>
+      <webElementGuid>51a7f8a6-9564-4a17-b2c6-3e54e27d5094</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +37,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Enter Manually</value>
-      <webElementGuid>3cc85233-af18-4573-87f6-cca0bbd9334f</webElementGuid>
+      <webElementGuid>7fda1773-c550-44f7-b53f-bbda677a472c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,15 +45,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;root&quot;)/div[@class=&quot;mobile-frame-container&quot;]/div[@class=&quot;screen-container onBoardingSpc&quot;]/div[@class=&quot;setHgth100percent&quot;]/div[1]/div[1]/div[@class=&quot;enterManuallyAdd&quot;]/div[3]/button[1]</value>
-      <webElementGuid>3a0f818f-e821-4947-8acc-253991d33ebe</webElementGuid>
+      <webElementGuid>0d452d6b-56f4-49e6-be7e-54f5f2241ddd</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:idRelative</name>
       <type>Main</type>
-      <value>//div[@id='root']/div/div/div/div/div/div[5]/div[3]/button</value>
-      <webElementGuid>ff286dce-3ef5-4495-920d-f2d02f3b908d</webElementGuid>
+      <value>//*[@id=&quot;root&quot;]/div/div/div/div/div/div[5]/div[3]/button</value>
+      <webElementGuid>a11e75be-7fb7-48ff-a26d-88d0c4d13fde</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -61,7 +61,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='OR'])[1]/following::button[1]</value>
-      <webElementGuid>12d4e445-642e-420a-8631-5eea68d93043</webElementGuid>
+      <webElementGuid>31a51a15-ab49-4079-b0de-aea0c6dbe089</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -69,7 +69,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Enter Manually']/parent::*</value>
-      <webElementGuid>30e25d91-fc69-44cb-9680-cc2fe5f38891</webElementGuid>
+      <webElementGuid>e936212e-89ac-429f-aa1c-e42977baa364</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,7 +77,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[3]/button</value>
-      <webElementGuid>81af1697-9080-444f-a95b-57ab8c389ad4</webElementGuid>
+      <webElementGuid>28beb724-1bd4-4f3a-a207-90572603733c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,6 +85,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[(text() = 'Enter Manually' or . = 'Enter Manually')]</value>
-      <webElementGuid>2a24ead0-31c7-44c2-b0aa-bf2bac40a627</webElementGuid>
+      <webElementGuid>46f0239e-a0ff-4719-9efd-ede168e91b33</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

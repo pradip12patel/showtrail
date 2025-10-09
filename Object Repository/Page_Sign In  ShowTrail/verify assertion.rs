@@ -7,12 +7,10 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//h2[contains(text(), 'Check Your Inbox')]&#xd;
-</value>
+         <value>//*[@id=&quot;root&quot;]/div/div/div[1]/div[1]/div[2]/img</value>
       </entry>
       <entry>
          <key>BASIC</key>
-         <value></value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>

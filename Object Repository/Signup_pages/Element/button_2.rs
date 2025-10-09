@@ -11,7 +11,7 @@
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//div[@id='root']/div/div/div/div/div/div/div[2]/button</value>
+         <value>//*[@id=&quot;root&quot;]/div/div/div/div/div/div/div[2]/div[2]/button</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>51aa81bb-96a0-482d-b67a-54a16bd3fadc</webElementGuid>
+      <webElementGuid>18884bb8-de86-4dd8-b98d-e6d69a39e40d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +37,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Next</value>
-      <webElementGuid>ac0e090d-15e1-4b8f-94e8-5e091082f3e8</webElementGuid>
+      <webElementGuid>64a95213-8152-44b6-8380-e662f2d58e68</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,15 +45,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;root&quot;)/div[@class=&quot;mobile-frame-container&quot;]/div[@class=&quot;screen-container onBoardingSpc&quot;]/div[@class=&quot;setHgth100percent&quot;]/div[@class=&quot;signUpSpaceAddress setupSignupUpr&quot;]/div[@class=&quot;setupSignupInr&quot;]/div[@class=&quot;setupSignup&quot;]/div[@class=&quot;signupAddressAI&quot;]/button[1]</value>
-      <webElementGuid>8d329ece-5fd4-43cb-a122-f6df5d6a6c9c</webElementGuid>
+      <webElementGuid>7058e54e-1809-4817-a4a2-37962c462fdc</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:idRelative</name>
       <type>Main</type>
-      <value>//div[@id='root']/div/div/div/div/div/div/div[2]/button</value>
-      <webElementGuid>14282e6c-47c9-480e-9563-6e6228686f93</webElementGuid>
+      <value>//*[@id=&quot;root&quot;]/div/div/div/div/div/div/div[2]/div[2]/button</value>
+      <webElementGuid>8daf7f64-1bad-4bc9-a227-b74fcba1b70f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -61,7 +61,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='*'])[3]/following::button[1]</value>
-      <webElementGuid>144f88f2-51c2-4d59-b5c8-abfa880871c7</webElementGuid>
+      <webElementGuid>6678bb4f-af13-4bea-a3cf-55e380f2072f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -69,7 +69,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Next']/parent::*</value>
-      <webElementGuid>eb760c95-9d57-45c9-809e-15f0e932e34c</webElementGuid>
+      <webElementGuid>f314f4bd-c805-442c-af2e-1c86234ee7bd</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,7 +77,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[2]/button</value>
-      <webElementGuid>6cdc9368-4709-462a-a6b0-5b7316cf9a30</webElementGuid>
+      <webElementGuid>260aafd5-c1a8-4216-909f-e6e3d359dd2a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,6 +85,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[(text() = 'Next' or . = 'Next')]</value>
-      <webElementGuid>8790199f-038b-4dc7-8346-b445e3d46d2f</webElementGuid>
+      <webElementGuid>5d6c3529-4613-4d67-826c-8e39771f1fce</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

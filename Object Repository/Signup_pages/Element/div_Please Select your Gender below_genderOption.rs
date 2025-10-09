@@ -11,7 +11,7 @@
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//div[@id='root']/div/div/div/div/div/div/div/div[4]/div</value>
+         <value>//*[@id=&quot;root&quot;]/div/div/div/div/div/div/div[1]/div[4]/div[1]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
-      <webElementGuid>46954407-d628-457f-acbb-afec4efa21fe</webElementGuid>
+      <webElementGuid>26c50670-d049-4977-bca2-c61109f9d61a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +37,7 @@
       <name>class</name>
       <type>Main</type>
       <value>genderOption</value>
-      <webElementGuid>4f2641c5-432d-40e0-8e7a-819c5e193964</webElementGuid>
+      <webElementGuid>2e863fc4-dc62-44dd-8d2c-addcf1c48187</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -45,7 +45,7 @@
       <name>text</name>
       <type>Main</type>
       <value>I am Male</value>
-      <webElementGuid>0958067f-0216-46d6-ab90-17f58815702f</webElementGuid>
+      <webElementGuid>0a3163b6-59cd-4c90-b38a-3f45884e8eda</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,15 +53,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;root&quot;)/div[@class=&quot;mobile-frame-container&quot;]/div[@class=&quot;screen-container onBoardingSpc&quot;]/div[@class=&quot;setHgth100percent&quot;]/div[@class=&quot;signUpSpaceGender setupSignupUpr&quot;]/div[@class=&quot;setupSignupInr&quot;]/div[@class=&quot;setupSignup&quot;]/div[1]/div[4]/div[@class=&quot;genderOption&quot;]</value>
-      <webElementGuid>c9099219-63dd-4fb8-8be8-106950a99eda</webElementGuid>
+      <webElementGuid>382abf12-ff24-4ae3-86cd-bbed10316feb</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:idRelative</name>
       <type>Main</type>
-      <value>//div[@id='root']/div/div/div/div/div/div/div/div[4]/div</value>
-      <webElementGuid>13923c7c-51db-4024-8141-a9e5355f82a2</webElementGuid>
+      <value>//*[@id=&quot;root&quot;]/div/div/div/div/div/div/div[1]/div[4]/div[1]</value>
+      <webElementGuid>273e11e7-bd2e-4ceb-91ab-5adb650f96ee</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -69,7 +69,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Please Select your Gender below!'])[1]/following::div[2]</value>
-      <webElementGuid>e56a5104-ab57-4652-b096-f53f1ef42c74</webElementGuid>
+      <webElementGuid>0c070d16-3a0a-4885-b83e-23a0bca6f76c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,7 +77,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Select your gender!'])[1]/following::div[3]</value>
-      <webElementGuid>6735d9cf-ff60-476f-a0b6-096106504b46</webElementGuid>
+      <webElementGuid>26c0a162-51de-4d0a-9a6f-b59b45f3425e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,7 +85,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='I am Female'])[1]/preceding::div[3]</value>
-      <webElementGuid>54803e6c-588b-4934-8618-157f938103ac</webElementGuid>
+      <webElementGuid>0644252b-fae5-465e-bc1a-ffdd10d87f36</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -93,7 +93,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[4]/div</value>
-      <webElementGuid>3d502813-2098-4eb5-a8ff-8449b2bd56f0</webElementGuid>
+      <webElementGuid>646c1021-87eb-426d-940d-02bdf3a354cf</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -101,6 +101,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//div[(text() = 'I am Male' or . = 'I am Male')]</value>
-      <webElementGuid>30e111ab-c0c8-4ee2-840c-d5f68dc0d3b4</webElementGuid>
+      <webElementGuid>05f6d699-d1a6-439e-943c-5dc5ce27b4fd</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

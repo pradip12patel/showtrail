@@ -17,6 +17,7 @@ import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
 import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
+import org.openqa.selenium.WebElement
 
 import org.openqa.selenium.chrome.ChromeOptions
 import org.openqa.selenium.WebDriver
@@ -56,8 +57,6 @@ WebUI.click(findTestObject('Object Repository/Page_Sign In  ShowTrail/button_Ema
 
 WebUI.delay(3) 
 
-//WebUI.verifyElementText(findTestObject('Page_Sign In  ShowTrail/verify assertion'), 'Check Your Inbox')
-
 WebUI.newTab('')
 
 WebUI.navigateToUrl('https://app.fastmail.com/login/')
@@ -80,13 +79,13 @@ try {
   if (WebUI.waitForElementVisible(findTestObject('Object Repository/Page_New Tab/Email_Subject_Welcome_ShowTrail'), 10)) {
         // Priority 1: click 'Welcome to ShowTrail'
         WebUI.click(findTestObject('Object Repository/Page_New Tab/Email_Subject_Welcome_ShowTrail'))
-        WebUI.comment('Clicked on Welcome ShowTrail email')
-		println('Clicked on Welcome ShowTrail email')
+        WebUI.comment('Clicked on Welcome ShowTrail email:'  + driver.getCurrentUrl())
+		println('Clicked on Welcome ShowTrail email:' + driver.getCurrentUrl())
     }         // Priority 2: If not, click 'Welcome back to ShowTrail'
 	else if (WebUI.waitForElementVisible(findTestObject('Object Repository/Page_New Tab/Email_Subject_WelcomeBackTapToLogin'), 10)) {
         WebUI.click(findTestObject('Object Repository/Page_New Tab/Email_Subject_WelcomeBackTapToLogin'))
-        WebUI.comment('Clicked on Welcome Back to Login email')
-		println('Clicked on Welcome Back to Login email')
+        WebUI.comment('Clicked on Welcome Back to Login email:'  + driver.getCurrentUrl())
+		println('Clicked on Welcome Back to Login email:'  + driver.getCurrentUrl())
     } else  {
         WebUI.comment('No expected emails were found')
 		println('No expected emails were found')
@@ -98,74 +97,44 @@ try {
 }
 
 
-
-//WebUI.waitForElementVisible(findTestObject('Page_New Tab/Email_Subject_Welcome_ShowTrail'), 10)
-
-//WebUI.click(findTestObject('Page_New Tab/Email_Subject_Welcome_ShowTrail'))
-
-
 try {
 	WebUI.delay(1)
 
-	def clicked = false
+	driver = DriverFactory.getWebDriver()
+	String linkUrl = null
 
-	// Priority 1: Welcome Back
+	// --- Find the verify link ---
 	if (WebUI.waitForElementVisible(findTestObject('Page_New Tab/Login_verify_link'), 5)) {
-		WebUI.click(findTestObject('Page_New Tab/Login_verify_link'))
-		WebUI.comment('✅ Clicked on Welcome Back to Login email')
-		println('✅ Clicked on Welcome Back to Login email')
-		clicked = true
-	}
-
-	// Priority 2: Signup Email
-	else if (WebUI.waitForElementVisible(findTestObject('Page_New Tab/Signup_verify_link'), 5)) {
-		WebUI.click(findTestObject('Page_New Tab/Signup_verify_link'))
-		WebUI.comment('✅ Clicked on Welcome ShowTrail email')
-		println('✅ Clicked on Welcome ShowTrail email')
-		clicked = true
+		WebElement loginLink = WebUI.findWebElement(findTestObject('Page_New Tab/Login_verify_link'))
+		linkUrl = loginLink.getAttribute("href")
+		WebUI.comment('✅ Found Welcome Back verify link: ' + linkUrl)
+	} else if (WebUI.waitForElementVisible(findTestObject('Page_New Tab/Signup_verify_link'), 5)) {
+		WebElement signupLink = WebUI.findWebElement(findTestObject('Page_New Tab/Signup_verify_link'))
+		linkUrl = signupLink.getAttribute("href")
+		WebUI.comment('✅ Found Signup verify link: ' + linkUrl)
 	} else {
-		WebUI.comment('⚠️ No expected emails were found')
-		println('⚠️ No expected emails were found')
+		WebUI.comment('⚠️ No verify link found')
 	}
 
-	if (clicked) {
-    WebUI.delay(3) // Allow new tab to open fully
+	// --- Open a new tab and navigate to the link ---
+	if (linkUrl != null) {
+		WebUI.executeJavaScript("window.open(arguments[0],'_blank')", Arrays.asList(linkUrl))
+		WebUI.delay(2)
 
-    // Target URL substring to match
-    String targetUrlSubstring = "go.showtrail.app/signup/drivers-license"
-    
-    List<String> allWindows = WebUI.getWindowHandles()
-    println("🧭 All open windows: " + allWindows)
-
-    boolean switched = false
-    for (int i = 0; i < allWindows.size(); i++) {
-        WebUI.switchToWindowIndex(i)
-        String currentUrl = WebUI.getUrl()
-        println("Checking window at index $i with URL: $currentUrl")
-        if (currentUrl.contains(targetUrlSubstring)) {
-            println("✅ Switched to target window at index $i")
-            switched = true
-            break
-        }
-    }
-    
-    if (!switched) {
-        println("⚠️ Could not find window with URL containing: $targetUrlSubstring")
-        // Optionally, fallback to last tab:
-        WebUI.switchToWindowIndex(allWindows.size() - 1)
-    }
-
-    WebUI.delay(2)
-}
+		// Switch to the new tab
+		List<String> tabs = new ArrayList<>(driver.getWindowHandles())
+		driver.switchTo().window(tabs.get(tabs.size() - 1))
+		WebUI.comment("🧭 Switched to the new tab with URL: " + driver.getCurrentUrl())
+	}
 
 } catch (Exception e) {
-	WebUI.comment('❌ Exception caught while interacting with emails: ' + e.getMessage())
+	WebUI.comment('❌ Exception caught while handling verify link: ' + e.getMessage())
 	WebUI.takeScreenshot()
 }
 
-    WebUI.delay(2)
+WebUI.delay(3)
 
-   WebUI.click(findTestObject('Object Repository/Signup_pages/Element/Entermanaul'))
+WebUI.click(findTestObject('Object Repository/Signup_pages/Element/Entermanaul'))
    
    WebUI.setText(findTestObject('Object Repository/Signup_pages/Element/Firstname'), 'sumit')
    
@@ -175,10 +144,38 @@ try {
    
    WebUI.click(findTestObject('Object Repository/Signup_pages/Element/button_1'))
    
+   WebUI.click(findTestObject('Object Repository/Signup_pages/Element/button_2'))
    
+   WebUI.click(findTestObject('Object Repository/Signup_pages/Element/div_Please Select your Gender below_genderOption'))
    
+   WebUI.click(findTestObject('Object Repository/Signup_pages/Element/button_2'))
    
+   WebUI.setText(findTestObject('Object Repository/Signup_pages/Element/address'), '34')
    
-//WebUI.click(findTestObject('Page_New Tab/Signup_verify_link'))
+   WebUI.delay(3)
+   
+   // Find all elements matching the TestObject
+   List<WebElement> addressList = WebUI.findWebElements(findTestObject('Object Repository/Signup_pages/Element/selectaddress'), 10)
+   
+   if (addressList.size() > 0) {
+	   //Click the first element
+	   addressList.get(0).click()
+	   WebUI.comment("✅ Clicked on first address in the list")
+	   
+	   // int randomIndex = new Random().nextInt(addressList.size())
+	   // addressList.get(randomIndex).click()
+	   // WebUI.comment("✅ Clicked on random address in the list")
+   } else {
+	   WebUI.comment("⚠️ No address elements found")
+   }
+   
+   WebUI.click(findTestObject('Object Repository/Signup_pages/Element/button_2'))
+   
+   WebUI.click(findTestObject('Object Repository/Signup_pages/Element/button_3'))
+   
+   WebUI.click(findTestObject('Object Repository/Signup_pages/Element/button_4'))
+   
+   WebUI.verifyElementVisible(findTestObject('Page_Sign In  ShowTrail/verify assertion'))
+   
 
   

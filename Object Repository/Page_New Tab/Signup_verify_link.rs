@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//a[normalize-space()='Verify Your Email']</value>
+         <value>//*[@id=&quot;defanged1&quot;]/table/tbody/tr[2]/td[2]/table/tbody/tr[16]/td/a</value>
       </entry>
       <entry>
          <key>BASIC</key>
