@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Please Select your Gender below_genderOption</name>
+   <tag></tag>
+   <elementGuidId>28bbcf33-27f9-4d89-a925-fa9a5ed64b47</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.genderOption</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='root']/div/div/div/div/div/div/div/div[4]/div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>div >> internal:has-text=/^I am Male$/ >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>46954407-d628-457f-acbb-afec4efa21fe</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>genderOption</value>
+      <webElementGuid>4f2641c5-432d-40e0-8e7a-819c5e193964</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>I am Male</value>
+      <webElementGuid>0958067f-0216-46d6-ab90-17f58815702f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/div[@class=&quot;mobile-frame-container&quot;]/div[@class=&quot;screen-container onBoardingSpc&quot;]/div[@class=&quot;setHgth100percent&quot;]/div[@class=&quot;signUpSpaceGender setupSignupUpr&quot;]/div[@class=&quot;setupSignupInr&quot;]/div[@class=&quot;setupSignup&quot;]/div[1]/div[4]/div[@class=&quot;genderOption&quot;]</value>
+      <webElementGuid>c9099219-63dd-4fb8-8be8-106950a99eda</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='root']/div/div/div/div/div/div/div/div[4]/div</value>
+      <webElementGuid>13923c7c-51db-4024-8141-a9e5355f82a2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Please Select your Gender below!'])[1]/following::div[2]</value>
+      <webElementGuid>e56a5104-ab57-4652-b096-f53f1ef42c74</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Select your gender!'])[1]/following::div[3]</value>
+      <webElementGuid>6735d9cf-ff60-476f-a0b6-096106504b46</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='I am Female'])[1]/preceding::div[3]</value>
+      <webElementGuid>54803e6c-588b-4934-8618-157f938103ac</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div</value>
+      <webElementGuid>3d502813-2098-4eb5-a8ff-8449b2bd56f0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'I am Male' or . = 'I am Male')]</value>
+      <webElementGuid>30e111ab-c0c8-4ee2-840c-d5f68dc0d3b4</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

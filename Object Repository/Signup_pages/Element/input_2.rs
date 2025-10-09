@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_2</name>
+   <tag></tag>
+   <elementGuidId>aa1c4c00-2da2-49ab-8a13-5e2de0d2eede</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(//input[@value=''])[3]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:attr=[placeholder=&quot;Enter last name here&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>3f7cd399-3abe-461c-a984-5cb365d555f1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Enter last name here</value>
+      <webElementGuid>c660a9b1-200d-4134-8fa2-81edd24f0477</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/div[@class=&quot;mobile-frame-container&quot;]/div[@class=&quot;screen-container onBoardingSpc&quot;]/div[@class=&quot;setHgth100percent&quot;]/div[@class=&quot;signUpSpace signFilNmUpr setupSignupUpr&quot;]/div[@class=&quot;signUpSpace signFilNmInr setupSignupInr&quot;]/div[@class=&quot;setupSignup&quot;]/div[1]/div[3]/div[@class=&quot;formCmnSpc&quot;]/div[2]/div[@class=&quot;AddFontFamily&quot;]/input[1]</value>
+      <webElementGuid>4670e01c-ee40-4cd7-b923-3cca6e3ea636</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//input[@value=''])[3]</value>
+      <webElementGuid>a98cd09b-5aae-4ae8-8e0c-608628c587d9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='root']/div/div/div/div/div/div/div/div[3]/div[3]/div[2]/div/input</value>
+      <webElementGuid>46b76755-d565-49e9-9faa-d99b2065c3e5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div[2]/div/input</value>
+      <webElementGuid>969fd597-921f-4fae-a8e7-387d99eb54e8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@placeholder = 'Enter last name here']</value>
+      <webElementGuid>6e428071-ec2e-4de0-8257-9516f3089bd4</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

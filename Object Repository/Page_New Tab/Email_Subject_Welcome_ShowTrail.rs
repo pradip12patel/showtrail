@@ -14,7 +14,7 @@
          <value></value>
       </entry>
    </selectorCollection>
-   <selectorMethod>BASIC</selectorMethod>
+   <selectorMethod>XPATH</selectorMethod>
    <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>false</useRalativeImagePath>
    <webElementProperties>
@@ -23,6 +23,6 @@
       <name>xpath:custom</name>
       <type>Main</type>
       <value>//span[contains(text(),&quot;Welcome! Sign Up and Explore What’s Inside&quot;)]</value>
-      <webElementGuid>6097997e-4191-4fe7-b8ba-b24276c77ec5</webElementGuid>
+      <webElementGuid>4ede3f50-2432-4a01-9cd2-c66b868e8e3b</webElementGuid>
    </webElementProperties>
 </WebElementEntity>

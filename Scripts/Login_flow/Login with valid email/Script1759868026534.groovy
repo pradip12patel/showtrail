@@ -47,7 +47,10 @@ WebUI.click(findTestObject('Object Repository/Page_ShowTrail  Plan, Explore, and
 
 WebUI.click(findTestObject('Object Repository/Page_ShowTrail  Plan, Explore, and Enjoy the Event/a'))
 
-WebUI.setText(findTestObject('Page_Sign In  ShowTrail/input_Email Address_signin-input'), 'vbvx765qft@dev.familyone.io')
+String formatted = new Date().format("ddMMyyyy_HHmm")
+String email = "s_" + formatted + "@dev.familyone.io"
+
+WebUI.setText(findTestObject('Page_Sign In  ShowTrail/input_Email Address_signin-input'), email)
 
 WebUI.click(findTestObject('Object Repository/Page_Sign In  ShowTrail/button_Email Address_magicLinkBtn'))
 
@@ -74,14 +77,14 @@ try {
    
     WebUI.delay(3)
 
-  if (WebUI.waitForElementVisible(findTestObject('Page_New Tab/email_Subject_WelcomeShowTrail'), 10)) {
+  if (WebUI.waitForElementVisible(findTestObject('Object Repository/Page_New Tab/Email_Subject_Welcome_ShowTrail'), 10)) {
         // Priority 1: click 'Welcome to ShowTrail'
-        WebUI.click(findTestObject('Page_New Tab/email_Subject_WelcomeShowTrail'))
+        WebUI.click(findTestObject('Object Repository/Page_New Tab/Email_Subject_Welcome_ShowTrail'))
         WebUI.comment('Clicked on Welcome ShowTrail email')
 		println('Clicked on Welcome ShowTrail email')
     }         // Priority 2: If not, click 'Welcome back to ShowTrail'
-	else if (WebUI.waitForElementVisible(findTestObject('Page_New Tab/Email_Subject_WelcomeBackTapToLogin'), 10)) {
-        WebUI.click(findTestObject('Page_New Tab/Email_Subject_WelcomeBackTapToLogin'))
+	else if (WebUI.waitForElementVisible(findTestObject('Object Repository/Page_New Tab/Email_Subject_WelcomeBackTapToLogin'), 10)) {
+        WebUI.click(findTestObject('Object Repository/Page_New Tab/Email_Subject_WelcomeBackTapToLogin'))
         WebUI.comment('Clicked on Welcome Back to Login email')
 		println('Clicked on Welcome Back to Login email')
     } else  {
@@ -102,33 +105,80 @@ try {
 
 
 try {
-	// Optional: wait for inbox load
-	WebUI.delay(3)
+	WebUI.delay(1)
 
-	// Priority 1: Click on 'Welcome Back' email if available
-	if (WebUI.waitForElementVisible(findTestObject('Page_New Tab/Login_verify_link'), 2)) {
+	def clicked = false
+
+	// Priority 1: Welcome Back
+	if (WebUI.waitForElementVisible(findTestObject('Page_New Tab/Login_verify_link'), 5)) {
 		WebUI.click(findTestObject('Page_New Tab/Login_verify_link'))
-		WebUI.comment('Clicked on Welcome Back to Login email')
-		println('Clicked on Welcome Back to Login email')
-	} else if (WebUI.waitForElementVisible(findTestObject('Page_New Tab/Signup_verify_link'), 2)) {
-		// Priority 2: If not, click 'Welcome to ShowTrail'
-		WebUI.click(findTestObject('Page_New Tab/Signup_verify_link'))
-		WebUI.comment('Clicked on Welcome ShowTrail email')
-		println('Clicked on Welcome ShowTrail email')
-	} else {
-		WebUI.comment('No expected emails were found')
-		println('No expected emails were found')
+		WebUI.comment('✅ Clicked on Welcome Back to Login email')
+		println('✅ Clicked on Welcome Back to Login email')
+		clicked = true
 	}
 
+	// Priority 2: Signup Email
+	else if (WebUI.waitForElementVisible(findTestObject('Page_New Tab/Signup_verify_link'), 5)) {
+		WebUI.click(findTestObject('Page_New Tab/Signup_verify_link'))
+		WebUI.comment('✅ Clicked on Welcome ShowTrail email')
+		println('✅ Clicked on Welcome ShowTrail email')
+		clicked = true
+	} else {
+		WebUI.comment('⚠️ No expected emails were found')
+		println('⚠️ No expected emails were found')
+	}
+
+	if (clicked) {
+    WebUI.delay(3) // Allow new tab to open fully
+
+    // Target URL substring to match
+    String targetUrlSubstring = "go.showtrail.app/signup/drivers-license"
+    
+    List<String> allWindows = WebUI.getWindowHandles()
+    println("🧭 All open windows: " + allWindows)
+
+    boolean switched = false
+    for (int i = 0; i < allWindows.size(); i++) {
+        WebUI.switchToWindowIndex(i)
+        String currentUrl = WebUI.getUrl()
+        println("Checking window at index $i with URL: $currentUrl")
+        if (currentUrl.contains(targetUrlSubstring)) {
+            println("✅ Switched to target window at index $i")
+            switched = true
+            break
+        }
+    }
+    
+    if (!switched) {
+        println("⚠️ Could not find window with URL containing: $targetUrlSubstring")
+        // Optionally, fallback to last tab:
+        WebUI.switchToWindowIndex(allWindows.size() - 1)
+    }
+
+    WebUI.delay(2)
+}
+
 } catch (Exception e) {
-	WebUI.comment('Exception caught while interacting with emails: ' + e.getMessage())
+	WebUI.comment('❌ Exception caught while interacting with emails: ' + e.getMessage())
 	WebUI.takeScreenshot()
 }
 
+    WebUI.delay(2)
 
+   WebUI.click(findTestObject('Object Repository/Signup_pages/Element/Entermanaul'))
+   
+   WebUI.setText(findTestObject('Object Repository/Signup_pages/Element/Firstname'), 'sumit')
+   
+   WebUI.setText(findTestObject('Object Repository/Signup_pages/Element/Middlename'), 'kumar')
+   
+   WebUI.setText(findTestObject('Object Repository/Signup_pages/Element/Lastname'), 'patel')
+   
+   WebUI.click(findTestObject('Object Repository/Signup_pages/Element/button_1'))
+   
+   
+   
+   
+   
 //WebUI.click(findTestObject('Page_New Tab/Signup_verify_link'))
 
-     WebUI.maximizeWindow()
-
-
-
+  
